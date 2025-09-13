@@ -1,0 +1,89 @@
+/*
+Background (page) → #EDE7F6 (lavender shade)
+
+Card background → #FFFFFF (white)
+
+Input border → #DDDDDD (light gray)
+
+Input text placeholder → #6B7280 (grayish)
+
+Button background → #4F46E5 (indigo/blue)
+
+Button hover (darker) → #3730A3 (deep indigo)
+
+Button text → #FFFFFF (white)
+
+Heading text → #111827 (almost black)
+
+Paragraph/result text → #333333 (dark gray)
+    */
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body{
+    background-color: #e4d8f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+main section{
+    display: flex;
+    flex-direction: column;
+    border: 0;
+    border-radius: 40px;
+    box-shadow: 0 0 4px rgba(144, 144, 144, 0.8);
+    background-color: #FFFFFF;
+    height: 65vh;
+    width: 75vh;
+    align-items: center;
+    row-gap: 20px;
+    
+}
+
+input {
+    text-align: center;
+    height: 70px;
+    width: 440px;
+    margin-top: 0px;
+    border-radius: 30px;
+    font-size: 25px;
+    
+}
+
+h1 {
+    color: #111827;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 38px;
+    margin-top: 50px;
+}
+
+p {
+    margin-top: 0px;
+    margin-bottom: 10px;
+    color: #333333;
+    font-size: 25px;
+}
+
+button {
+    height: 70px;
+    width: 440px;
+    margin-top: 10px;
+    background-color: #6761d2;
+    color: #FFFFFF;
+    border-radius: 30px;
+    border: 0px;
+    font-size: 25px;
+}
+
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+    max-width: 440px;
+}
